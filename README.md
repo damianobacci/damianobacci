@@ -1,6 +1,6 @@
-I am a software developer and data journalist constantly learning new stuff in the deep ocean of computer science. Here you can find experiments, under development and completed projects.
+Software and web developer, a data journalist in the past. 
 
-I am studying the [Teach Yourself Computer Science](https://teachyourselfcs.com/) curriculum, re-learning math through the [Art Of Problem Solving books](https://artofproblemsolving.com/store).
+Comfortable with code, data and words.
 
 [Website](https://damianobacci.net/) · [LinkedIn](https://www.linkedin.com/in/damianobacci/) · [E-mail](mailto:damiano.bacci@gmail.com)
 
